@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Recipes</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/bxslider/4.2.12/jquery.bxslider.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/bxslider/4.2.12/jquery.bxslider.min.js"></script>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <div class="container">
+
+        <div class="logo">
+            <img src="fork_knife.png" alt="Логотип вилка и нож" class="logo_icon">
+            <h1 class="logo_item">daily dish.</h1>
+        </div>
+
+        <div class="burger-menu">
+            <span></span>
+        </div>
+
+        <nav class="main-nav">
+            <ul class="nav-list">
+                <li class="list__item"><a href="index.html">Главная</a></li>
+                <li class="list__item"><a href="recipes.html">Рецепты</a></li>
+                <li class="list__item"><a href="project.html">О проекте</a></li>
+            </ul>
+        </nav>
+
+        <div class="header_right">
+            <button class="search_btn" id="openSearchBtn" type="button" aria-label="Поиск">
+                <img src="search.png" alt="Поиск" class="search_icon">
+            </button>
+
+            <label class="switch" aria-label="Сменить язык">
+                <input type="checkbox" id="langToggle">
+                <span class="slider">
+                    <span class="lang-text ru">RU</span>
+                    <span class="lang-text en">EN</span>
+                </span>
+            </label>
+        </div>
+
+        <div class="search_panel" id="searchPanel">
+            <div class="search_panel_content">
+                <input type="text" placeholder="Введите название рецепта..." id="searchInput">
+                <button class="close_btn" id="closeSearchBtn" type="button">&times;</button>
+            </div>
+        </div>
+
+    </div>
+
+
+    <!-- MAIN -->
+    <div class="main_container">
+
+        <div class="main_text">
+
+            <p class="hero_p">ВКУСНЫЕ РЕЦЕПТЫ КАЖДЫЙ ДЕНЬ</p>
+
+            <h1 class="hero_title">
+                Good food,<br>
+                <span class="highlight">good mood</span><span class="dot">.</span>
+            </h1>
+
+            <p class="hero_paragraph">
+                Найди свой любимый рецепт и приготовь что-то особенное!
+            </p>
+
+            <div class="main_categories">
+
+                <h2>Популярные категории</h2>
+
+                <div class="categories_button">
+                    <button type="button">Завтраки</button>
+                    <button type="button">Обеды</button>
+                    <button type="button">Ужины</button>
+                    <button type="button">Десерты</button>
+                    <button type="button">Закуски</button>
+                </div>
+
+            </div>
+
+        </div>
+
+        <img src="breakfast.jpg" alt="Завтрак" class="main_image">
+
+    </div>
+
+
+    <!-- POPULAR RECIPES -->
+    <div class="recipes_cards">
+
+        <div class="recipes">
+
+            <div class="recipes_text">
+                <h1>Популярные рецепты</h1>
+                <a href="recipes.html">Смотреть все →</a>
+            </div>
+
+            <div class="recipes_list">
+
+                <!-- RECIPE CARD 1 -->
+                <div class="recipe_card">
+                    <div class="recipe_image_wrapper">
+                        <img src="блинчики.jpg" alt="Блинчики с ягодами">
+                        <button class="favorite_btn" type="button">♡</button>
+                    </div>
+
+                    <h3>Блинчики с ягодами</h3>
+
+                    <div class="recipe_info">
+                        <span>◷ 20 минут</span>
+                        <span>◇ Лёгкий</span>
+                    </div>
+
+                    <div class="recipe_bottom">
+                        <span class="recipe_category">Завтраки</span>
+
+                        <div class="portion_control">
+                            <button type="button">−</button>
+                            <span>Порций</span>
+                            <button type="button">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- RECIPE CARD 2 -->
+                <div class="recipe_card">
+                    <div class="recipe_image_wrapper">
+                        <img src="pastacarbonara.jpg" alt="pastacarbonara">
+                        <button class="favorite_btn" type="button">♡</button>
+                    </div>
+
+                    <h3>Паста карбонара</h3>
+
+                    <div class="recipe_info">
+                        <span>◷ 40 минут</span>
+                        <span>◇ Средний</span>
+                    </div>
+
+                    <div class="recipe_bottom">
+                        <span class="recipe_category_dinner">Ужины</span>
+
+                        <div class="portion_control">
+                            <button type="button">−</button>
+                            <span>Порций</span>
+                            <button type="button">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- RECIPE CARD 3 -->
+                <div class="recipe_card">
+                    <div class="recipe_image_wrapper">
+                        <img src="salad.jpg" alt="Салад с курицей и авокадо">
+                        <button class="favorite_btn" type="button">♡</button>
+                    </div>
+
+                    <h3>Салад с курицей и авокадо</h3>
+
+                    <div class="recipe_info">
+                        <span>◷ 15 минут</span>
+                        <span>◇ Лёгкий</span>
+                    </div>
+
+                    <div class="recipe_bottom">
+                        <span class="recipe_category_lunch">Обед</span>
+
+                        <div class="portion_control">
+                            <button type="button">−</button>
+                            <span>Порций</span>
+                            <button type="button">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- RECIPE CARD 4 -->
+                <div class="recipe_card">
+                    <div class="recipe_image_wrapper">
+                        <img src="chocolatemousse.jpg" alt="Шоколадный мусс">
+                        <button class="favorite_btn" type="button">♡</button>
+                    </div>
+
+                    <h3>Шоколадный мусс</h3>
+
+                    <div class="recipe_info">
+                        <span>◷ 20 минут</span>
+                        <span>◇ Лёгкий</span>
+                    </div>
+
+                    <div class="recipe_bottom">
+                        <span class="recipe_category_dessert">Десерты</span>
+
+                        <div class="portion_control">
+                            <button type="button">−</button>
+                            <span>Порций</span>
+                            <button type="button">+</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

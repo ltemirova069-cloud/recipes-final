@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="recipes.css">
+    <title>Recipes</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/bxslider/4.2.12/jquery.bxslider.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/bxslider/4.2.12/jquery.bxslider.min.js"></script>
+</head>
+<body>
+    <!-- HEADER -->
+    <div class="container">
+
+        <div class="logo">
+            <img src="fork_knife.png" alt="Логотип вилка и нож" class="logo_icon">
+            <h1 class="logo_item">daily dish.</h1>
+        </div>
+
+        <div class="burger-menu">
+            <span></span>
+        </div>
+
+        <nav class="main-nav">
+            <ul class="nav-list">
+                <li class="list__item"><a href="index.html">Главная</a></li>
+                <li class="list__item"><a href="recipes.html">Рецепты</a></li>
+                <li class="list__item"><a href="project.html">О проекте</a></li>
+            </ul>
+        </nav>
+
+        <div class="header_right">
+            <button class="search_btn" id="openSearchBtn" type="button" aria-label="Поиск">
+                <img src="search.png" alt="Поиск" class="search_icon">
+            </button>
+
+            <label class="switch" aria-label="Сменить язык">
+                <input type="checkbox" id="langToggle">
+                <span class="slider">
+                    <span class="lang-text ru">RU</span>
+                    <span class="lang-text en">EN</span>
+                </span>
+            </label>
+
+        </div>
+
+        <div class="search_panel" id="searchPanel">
+            <div class="search_panel_content">
+                <input type="text" placeholder="Введите название рецепта..." id="searchInput">
+                <button class="close_btn" id="closeSearchBtn" type="button">&times;</button>
+            </div>
+        </div>
+
+    </div>
+
+
+    <!-- RECIPES LIST (12 карточек в сетке) -->
+    <div class="recipes_list">
+        
+        <!-- РЯД 1 -->
+        <div class="recipe_card" data-id="1">
+            <div class="recipe_image_wrapper">
+                <img src="блинчики.jpg" alt="Блинчики с ягодами">
+                <button class="favorite_btn" type="button">♡</button>
+            </div>
+            <h3>Блинчики с ягодами</h3>
+            <div class="recipe_info">
+                <span>◷ 20 минут</span>
+                <span>◇ Лёгкий</span>
+            </div>
+            <div class="recipe_bottom">
+                <span class="recipe_category">Завтраки</span>
+                <div class="portion_control">
+                    <button>−</button>
+                    <span>Порций</span>
+                    <button>+</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="recipe_card" data-id="2">
+            <div class="recipe_image_wrapper">
+                <img src="pastacarbonara.jpg" alt="Паста карбонара">
+                <button class="favorite_btn" type="button">♡</button>
+            </div>
+            <h3>Паста карбонара</h3>
+            <div class="recipe_info">
+                <span>◷ 40 минут</span>
+                <span>◇ Средний</span>
+            </div>
+            <div class="recipe_bottom">
+                <span class="recipe_category_dinner">Ужины</span>
+                <div class="portion_control">
+                    <button>−</button>
+                    <span>Порций</span>
+                    <button>+</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="recipe_card" data-id="3">
+            <div class="recipe_image_wrapper">
+                <img src="salad.jpg" alt="Салат с курицей и авокадо">
+                <button class="favorite_btn" type="button">♡</button>
+            </div>
+            <h3>Салат с курицей и авокадо</h3>
+            <div class="recipe_info">
+                <span>◷ 15 минут</span>
+                <span>◇ Лёгкий</span>
+            </div>
+            <div class="recipe_bottom">
+                <span class="recipe_category_lunch">Обед</span>
+                <div class="portion_control">
+                    <button>−</button>
+                    <span>Порций</span>
+                    <button>+</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="recipe_card" data-id="4">
+            <div class="recipe_image_wrapper">
+                <img src="chocolatemousse.jpg" alt="Шоколадный мусс">
+                <button class="favorite_btn" type="button">♡</button>
+            </div>
+            <h3>Шоколадный мусс</h3>
+            <div class="recipe_info">
+                <span>◷ 20 минут</span>
+                <span>◇ Лёгкий</span>
+            </div>
+            <div class="recipe_bottom">
+                <span class="recipe_category_dessert">Десерты</span>
+                <div class="portion_control">
+                    <button>−</button>
+                    <span>Порций</span>
+                    <button>+</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- РЯД 2 -->
+        <div class="recipe_card" data-id="5">
+            <div class="recipe_image_wrapper">
+                <img src="kartoshka.jpg" alt="Пирожное картошка">
+                <button class="favorite_btn" type="button">♡</button>
+            </div>
+            <h3>Пирожное картошка</h3>
+            <div class="recipe_info">
+                <span>◷ 30 минут</span>
+                <span>◇ Средний</span>
+            </div>
+            <div class="recipe_bottom">
+                <span class="recipe_category_dessert">Десерты</span>
+                <div class="portion_control">
+                    <button>−</button>
+                    <span>Порций</span>
+                    <button>+</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="recipe_card" data-id="6">
+            <div class="recipe_image_wrapper">
+                <img src="pie.jpg" alt="Американский яблочный пирог">
+                <button class="favorite_btn" type="button">♡</button>
+            </div>
+            <h3>Яблочный пирог</h3>
+            <div class="recipe_info">
+                <span>◷ 40 минут</span>
+                <span>◇ Средний</span>
+            </div>
+            <div class="recipe_bottom">
+                <span class="recipe_category_dessert">Десерты</span>
+                <div class="portion_control">
+                    <button>−</button>
+                    <span>Порций</span>
+                    <button>+</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="recipe_card" data-id="7">
+            <div class="recipe_image_wrapper">
+                <img src="pizza_67.jpg" alt="Пицца в форме 67">
+                <button class="favorite_btn" type="button">♡</button>
+            </div>
+            <h3>Пицца 67</h3>
+            <div class="recipe_info">
+                <span>◷ 1.5 час</span>
+                <span>◇ Средний</span>
+            </div>
+            <div class="recipe_bottom">
+                <span class="recipe_category_lunch">Обед</span>
+                <div class="portion_control">
+                    <button>−</button>
+                    <span>Порций</span>
+                    <button>+</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="recipe_card" data-id="8">
+            <div class="recipe_image_wrapper">
+                <img src="tiramisu.jpg" alt="Тирамису">
+                <button class="favorite_btn" type="button">♡</button>
+            </div>
+            <h3>Тирамису</h3>
+            <div class="recipe_info">
+                <span>◷ 30 минут</span>
+                <span>◇ Лёгкий</span>
+            </div>
+            <div class="recipe_bottom">
+                <span class="recipe_category_dessert">Десерты</span>
+                <div class="portion_control">
+                    <button>−</button>
+                    <span>Порций</span>
+                    <button>+</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- РЯД 3 -->
+        <div class="recipe_card" data-id="9">
+            <div class="recipe_image_wrapper">
+                <img src="french_fries.jpg" alt="Картошка фри">
+                <button class="favorite_btn" type="button">♡</button>
+            </div>
+            <h3>Картошка фри</h3>
+            <div class="recipe_info">
+                <span>◷ 30 минут</span>
+                <span>◇ Лёгкий</span>
+            </div>
+            <div class="recipe_bottom">
+                <span class="recipe_category_snack">Закуски</span>
+                <div class="portion_control">
+                    <button>−</button>
+                    <span>Порций</span>
+                    <button>+</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="recipe_card" data-id="10">
+            <div class="recipe_image_wrapper">
+                <img src="olivie.jpg" alt="Салат оливье">
+                <button class="favorite_btn" type="button">♡</button>
+            </div>
+            <h3>Салат оливье</h3>
+            <div class="recipe_info">
+                <span>◷ 40 минут</span>
+                <span>◇ Легкий</span>
+            </div>
+            <div class="recipe_bottom">
+                <span class="recipe_category_snack">Закуски</span>
+                <div class="portion_control">
+                    <button>−</button>
+                    <span>Порций</span>
+                    <button>+</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="recipe_card" data-id="11">
+            <div class="recipe_image_wrapper">
+                <img src="pure.jpg" alt="Картофельное пюре с котлетами">
+                <button class="favorite_btn" type="button">♡</button>
+            </div>
+            <h3>Пюре с котлетами</h3>
+            <div class="recipe_info">
+                <span>◷ 50 минут</span>
+                <span>◇ Средний</span>
+            </div>
+            <div class="recipe_bottom">
+                <span class="recipe_category_dinner">Обед</span>
+                <div class="portion_control">
+                    <button>−</button>
+                    <span>Порций</span>
+                    <button>+</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="recipe_card" data-id="12">
+            <div class="recipe_image_wrapper">
+                <img src="borsh.jpg" alt="Борщ">
+                <button class="favorite_btn" type="button">♡</button>
+            </div>
+            <h3>Борщ</h3>
+            <div class="recipe_info">
+                <span>◷ 1 час</span>
+                <span>◇ Средний</span>
+            </div>
+            <div class="recipe_bottom">
+                <span class="recipe_category_dessert">Обед</span>
+                <div class="portion_control">
+                    <button>−</button>
+                    <span>Порций</span>
+                    <button>+</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="recipes.js"></script>
+</body>
+</html>

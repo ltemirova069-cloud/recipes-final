@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Рецепт</title>
+    <link rel="stylesheet" href="recipes.css">
+</head>
+<body>
+    <div class="container">
+        <a href="recipes.html">← Назад ко всем рецептам</a>
+    </div>
+
+    <main id="recipePage" style="max-width: 900px; margin: 0 auto; padding: 24px 56px 72px;">
+        <img id="recipeImg" src="" alt="" style="width: 100%; max-height: 420px; object-fit: cover; border-radius: 24px; margin-bottom: 24px;">
+        <h1 id="recipeTitle" style="margin-bottom: 12px;"></h1>
+        <p id="recipeMeta" style="margin-bottom: 24px; color: #6E6862;"></p>
+
+        <h2>Ингредиенты</h2>
+        <ul id="recipeIngredients" style="margin: 12px 0 24px 20px;"></ul>
+
+        <h2>Приготовление</h2>
+        <ol id="recipeSteps" style="margin: 12px 0 0 20px; display: flex; flex-direction: column; gap: 10px;"></ol>
+    </main>
+
+    <script src="recipe.js"></script>
+</body>
+</html>

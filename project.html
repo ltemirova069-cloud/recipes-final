@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="project.css">
+    <title>Recipes</title>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <div class="container">
+
+        <div class="logo">
+            <img src="fork_knife.png" alt="Логотип вилка и нож" class="logo_icon">
+            <h1 class="logo_item">daily dish.</h1>
+        </div>
+
+        <div class="burger-menu">
+            <span></span>
+        </div>
+
+        <nav class="main-nav">
+            <ul class="nav-list">
+                <li class="list__item"><a href="index.html">Главная</a></li>
+                <li class="list__item"><a href="recipes.html">Рецепты</a></li>
+                <li class="list__item"><a href="project.html">О проекте</a></li>
+            </ul>
+        </nav>
+
+        <div class="header_right">
+            <button class="search_btn" id="openSearchBtn" type="button" aria-label="Поиск">
+                <img src="search.png" alt="Поиск" class="search_icon">
+            </button>
+
+            <label class="switch" aria-label="Сменить язык">
+                <input type="checkbox" id="langToggle">
+                <span class="slider">
+                    <span class="lang-text ru">RU</span>
+                    <span class="lang-text en">EN</span>
+                </span>
+            </label>
+
+        </div>
+
+        <div class="search_panel" id="searchPanel">
+            <div class="search_panel_content">
+                <input type="text" placeholder="Введите название рецепта..." id="searchInput">
+                <button class="close_btn" id="closeSearchBtn" type="button">&times;</button>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- MAIN -->
+    <div class="main_container">
+
+        <div class="main_text">
+
+            <p class="hero_p">О ПРОЕКТЕ</p>
+
+            <h1 class="hero_title">
+                Daily dish -<br>
+                <span class="highlight">вкус каждого дня!</span>
+            </h1>
+
+            <p class="hero_paragraph">
+                Daily Dish — это сайт для тех, кто любит вкусную еду и хочет каждый день находить новые идеи для приготовления блюд. Здесь ты найдёшь разнообразные рецепты на завтрак, обед, ужин и десерт.
+            </p>
+            <p class="hero_paragraph">
+                Мы собрали рецепты с простыми инструкциями, указали время приготовления и добавили удобные категории, чтобы ты мог легко выбрать подходящее блюдо.
+            </p>
+            <p class="hero_paragraph">
+                Наша цель — сделать приготовление еды простым, интересным и вдохновляющим. Ведь хорошая еда — это хорошее настроение!
+            </p>
+
+        </div>
+
+        <img src="fon.png" alt="Завтрак" class="main_image">
+
+    </div>
+    <section class="reviews-section">
+        <h2 class="reviews-title">Отзывы</h2>
+
+        <div class="reviews-grid">
+            <div class="review-card card-1">
+                <div class="avatar-placeholder">
+                <img src="photo_profile.jpg" alt="Отзыв 1">
+                </div>
+                <div class="review-text">
+                <p>Очень понравились рецепты! Готовила завтрак по инструкции — всё получилось с первого раза, семья в восторге.</p>
+                </div>
+            </div>
+
+            <div class="review-card card-2">
+                <div class="avatar-placeholder">
+                <img src="photo_profile.jpg" alt="Отзыв 2">
+                </div>
+                <div class="review-text">
+                <p>Удобный сайт и понятное время приготовления. Теперь не нужно долго думать, что приготовить на ужин.</p>
+                </div>
+            </div>
+
+            <div class="review-card card-3">
+                <div class="avatar-placeholder">
+                <img src="photo_profile.jpg" alt="Отзыв 3">
+                </div>
+                <div class="review-text">
+                <p>Отличная подборка блюд на каждый день. Простые продукты и очень подробное описание шагов.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <script src="script.js"></script>
+
+</body>
+</html>
